@@ -65,7 +65,7 @@ This changes the randomized question order.
 ## Project Structure
 
 ```text
-worst-ever-calculator/
+worstcalculatorever/
 ├── LICENSE
 ├── README.md
 └── generator.py
