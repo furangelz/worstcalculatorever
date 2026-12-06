@@ -66,8 +66,9 @@ This changes the randomized question order.
 
 ```text
 worst-ever-calculator/
-├── generator.py
-└── README.md
+├── LICENSE
+├── README.md
+└── generator.py
 ```
 
 ## Warning
